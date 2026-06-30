@@ -1,0 +1,28 @@
+# Secrets
+.env
+platform_backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+data/
+
+# Node
+node_modules/
+new ui/node_modules/
+platform_backend/node_modules/
+*.local
+
+# Build
+new ui/dist/
+new ui/.vite/
+
+# DB
+platform_backend/*.db
+
+# OS
+.DS_Store
+Thumbs.db
